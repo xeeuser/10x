@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auxano Studio | Premium Full Stack Web &amp; App Development — Delhi, India</title>
+  <meta name="description" content="Auxano Studio — Delhi's premier full-stack web &amp; app development studio. React, Next.js, Flutter, AI integration. Founded by Pratik Sharma. 150+ projects delivered." />
+  <meta name="keywords" content="full stack development, web app development, mobile app, UI/UX design, Delhi, India, React, Flutter, AI, Next.js, Node.js, cloud, DevOps" />
+  <meta property="og:title" content="Auxano Studio — Craft. Code. Scale." />
+  <meta property="og:description" content="Premium digital studio in Delhi. Bold ideas. Exceptional products. Measurable growth." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#010815" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursor-dot"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scroll-progress"></div>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">
+      <span class="l-icon">◈</span>
+      <span class="l-text">AUXANO</span>
+    </div>
+    <div class="loader-bar-wrap"><div class="loader-bar" id="loader-bar"></div></div>
+    <div class="loader-pct" id="loader-pct">0%</div>
+    <p class="loader-tagline">Initializing digital excellence…</p>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">
+      <span class="logo-sym">◈</span>
+      <span class="logo-name">AUXANO</span>
+    </a>
+    <nav class="nav-menu" id="nav-menu" role="navigation" aria-label="Main navigation">
+      <ul class="nav-list">
+        <li><a href="#home"       class="nav-link" data-section="home">Home</a></li>
+        <li><a href="#services"   class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#about"      class="nav-link" data-section="about">About</a></li>
+        <li><a href="#portfolio"  class="nav-link" data-section="portfolio">Work</a></li>
+        <li><a href="#tech"       class="nav-link" data-section="tech">Tech</a></li>
+        <li><a href="#team"       class="nav-link" data-section="team">Team</a></li>
+        <li><a href="#pricing"    class="nav-link" data-section="pricing">Pricing</a></li>
+        <li><a href="#contact"    class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav-cta magnetic">Start a Project <i class="fas fa-arrow-right"></i></a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="ham-line"></span><span class="ham-line"></span><span class="ham-line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-noise"></div>
+  <div class="hero-grid-bg"></div>
+
+  <!-- Floating tech cards -->
+  <div class="hero-tech-cards" aria-hidden="true">
+    <div class="htc htc-1 glass"><span class="htc-dot"></span><span class="htc-icon">⚛</span><span>React 18</span></div>
+    <div class="htc htc-2 glass"><span class="htc-dot htc-dot-g"></span><span class="htc-icon">🚀</span><span>Next.js</span></div>
+    <div class="htc htc-3 glass"><span class="htc-dot htc-dot-p"></span><span class="htc-icon">💙</span><span>Flutter</span></div>
+    <div class="htc htc-4 glass"><span class="htc-dot"></span><span class="htc-icon">🤖</span><span>AI · ML</span></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge reveal-fade">
+      <span class="badge-pulse"></span>
+      Available for new projects — Delhi, India
+    </div>
+    <h1 class="hero-h1 reveal-fade" style="--d:.1s">
+      <span class="h1-line">We Craft</span>
+      <span class="h1-line h1-gradient" id="typewriter-target">Digital Excellence</span>
+      <span class="h1-line">That <em>Scales.</em></span>
+    </h1>
+    <p class="hero-sub reveal-fade" style="--d:.25s">
+      Premium full-stack web &amp; app studio based in Delhi, India.<br />
+      Bold ideas — exceptional products — measurable growth.
+    </p>
+    <div class="hero-ctas reveal-fade" style="--d:.35s">
+      <a href="#portfolio" class="btn-primary magnetic"><span>View Our Work</span><i class="fas fa-arrow-right"></i></a>
+      <a href="#contact"   class="btn-ghost  magnetic"><span>Free Consultation</span><i class="fas fa-calendar-check"></i></a>
+    </div>
+    <div class="hero-kpis reveal-fade" style="--d:.45s">
+      <div class="kpi"><span class="kpi-num">150+</span><span class="kpi-label">Projects Delivered</span></div>
+      <div class="kpi-sep"></div>
+      <div class="kpi"><span class="kpi-num">98%</span><span class="kpi-label">Client Satisfaction</span></div>
+      <div class="kpi-sep"></div>
+      <div class="kpi"><span class="kpi-num">5+</span><span class="kpi-label">Years Excellence</span></div>
+      <div class="kpi-sep"></div>
+      <div class="kpi"><span class="kpi-num">20+</span><span class="kpi-label">Global Clients</span></div>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-inner">
+    <div class="marquee-row">
+      <span>Web Development</span><span class="mdot">◆</span>
+      <span>Mobile Apps</span><span class="mdot">◆</span>
+      <span>UI/UX Design</span><span class="mdot">◆</span>
+      <span>Cloud &amp; DevOps</span><span class="mdot">◆</span>
+      <span>AI Integration</span><span class="mdot">◆</span>
+      <span>Brand Identity</span><span class="mdot">◆</span>
+      <span>SaaS Products</span><span class="mdot">◆</span>
+      <span>API Architecture</span><span class="mdot">◆</span>
+      <span>E-Commerce</span><span class="mdot">◆</span>
+      <span>Data Dashboards</span><span class="mdot">◆</span>
+      <span>Web Development</span><span class="mdot">◆</span>
+      <span>Mobile Apps</span><span class="mdot">◆</span>
+      <span>UI/UX Design</span><span class="mdot">◆</span>
+      <span>Cloud &amp; DevOps</span><span class="mdot">◆</span>
+      <span>AI Integration</span><span class="mdot">◆</span>
+      <span>Brand Identity</span><span class="mdot">◆</span>
+      <span>SaaS Products</span><span class="mdot">◆</span>
+      <span>API Architecture</span><span class="mdot">◆</span>
+      <span>E-Commerce</span><span class="mdot">◆</span>
+      <span>Data Dashboards</span><span class="mdot">◆</span>
+    </div>
+  </div>
+  <div class="marquee-inner marquee-inner-2">
+    <div class="marquee-row marquee-row-reverse">
+      <span>React</span><span class="mdot">◆</span>
+      <span>Next.js</span><span class="mdot">◆</span>
+      <span>Flutter</span><span class="mdot">◆</span>
+      <span>Node.js</span><span class="mdot">◆</span>
+      <span>Python</span><span class="mdot">◆</span>
+      <span>TypeScript</span><span class="mdot">◆</span>
+      <span>AWS</span><span class="mdot">◆</span>
+      <span>Docker</span><span class="mdot">◆</span>
+      <span>PostgreSQL</span><span class="mdot">◆</span>
+      <span>MongoDB</span><span class="mdot">◆</span>
+      <span>React</span><span class="mdot">◆</span>
+      <span>Next.js</span><span class="mdot">◆</span>
+      <span>Flutter</span><span class="mdot">◆</span>
+      <span>Node.js</span><span class="mdot">◆</span>
+      <span>Python</span><span class="mdot">◆</span>
+      <span>TypeScript</span><span class="mdot">◆</span>
+      <span>AWS</span><span class="mdot">◆</span>
+      <span>Docker</span><span class="mdot">◆</span>
+      <span>PostgreSQL</span><span class="mdot">◆</span>
+      <span>MongoDB</span><span class="mdot">◆</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">What We Do</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Comprehensive <span class="grad">Digital Solutions</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">From concept to deployment — end-to-end solutions that drive real growth and lasting impact.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="svc-card glass reveal-up" style="--d:0s">
+        <div class="svc-icon-ring">
+          <div class="svc-icon"><i class="fas fa-code"></i></div>
+          <div class="svc-ring"></div>
+        </div>
+        <h3>Full Stack Web Development</h3>
+        <p>Scalable web applications from MVP to enterprise. Built with performance, security, and growth in mind — using the most modern, battle-tested stack available.</p>
+        <div class="svc-tags"><span>React</span><span>Next.js</span><span>Node.js</span><span>GraphQL</span><span>TypeScript</span></div>
+        <a href="#contact" class="svc-link">Start a Project <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+
+      <div class="svc-card glass reveal-up" style="--d:.07s">
+        <div class="svc-icon-ring">
+          <div class="svc-icon"><i class="fas fa-mobile-alt"></i></div>
+          <div class="svc-ring"></div>
+        </div>
+        <h3>Mobile App Development</h3>
+        <p>Native &amp; cross-platform apps for iOS and Android. Smooth, intuitive experiences that users love — built to perform on every device, every network.</p>
+        <div class="svc-tags"><span>Flutter</span><span>React Native</span><span>Swift</span><span>Kotlin</span></div>
+        <a href="#contact" class="svc-link">Start a Project <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+
+      <div class="svc-card glass reveal-up" style="--d:.14s">
+        <div class="svc-icon-ring">
+          <div class="svc-icon"><i class="fas fa-palette"></i></div>
+          <div class="svc-ring"></div>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>Human-centred design backed by research &amp; data. Beautiful interfaces that convert visitors into loyal users — every pixel is intentional.</p>
+        <div class="svc-tags"><span>Figma</span><span>Prototyping</span><span>Research</span><span>Design Systems</span></div>
+        <a href="#contact" class="svc-link">Start a Project <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+
+      <div class="svc-card glass reveal-up" style="--d:.21s">
+        <div class="svc-icon-ring">
+          <div class="svc-icon"><i class="fas fa-cloud"></i></div>
+          <div class="svc-ring"></div>
+        </div>
+        <h3>Cloud &amp; DevOps</h3>
+        <p>Rock-solid cloud infrastructure, CI/CD pipelines, and DevOps best practices for bulletproof reliability — 99.9% uptime guaranteed on all managed deployments.</p>
+        <div class="svc-tags"><span>AWS</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Terraform</span></div>
+        <a href="#contact" class="svc-link">Start a Project <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+
+      <div class="svc-card glass reveal-up" style="--d:.28s">
+        <div class="svc-icon-ring">
+          <div class="svc-icon"><i class="fas fa-brain"></i></div>
+          <div class="svc-ring"></div>
+        </div>
+        <h3>AI &amp; ML Integration</h3>
+        <p>Intelligent features powered by cutting-edge AI. Chatbots, recommendation engines, predictive analytics &amp; RAG pipelines that give your product a real edge.</p>
+        <div class="svc-tags"><span>OpenAI</span><span>LangChain</span><span>TensorFlow</span><span>RAG</span><span>Vector DB</span></div>
+        <a href="#contact" class="svc-link">Start a Project <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+
+      <div class="svc-card glass reveal-up" style="--d:.35s">
+        <div class="svc-icon-ring">
+          <div class="svc-icon"><i class="fas fa-gem"></i></div>
+          <div class="svc-ring"></div>
+        </div>
+        <h3>Brand &amp; Digital Identity</h3>
+        <p>Comprehensive brand strategy, visual identity, and digital presence that makes your business unforgettable — from logo to full brand guidelines.</p>
+        <div class="svc-tags"><span>Logo Design</span><span>Brand Strategy</span><span>Guidelines</span><span>Motion</span></div>
+        <a href="#contact" class="svc-link">Start a Project <i class="fas fa-long-arrow-alt-right"></i></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-band">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal-fade">
+        <div class="stat-icon-sm"><i class="fas fa-rocket"></i></div>
+        <div class="stat-val"><span class="counter" data-target="150">0</span><span class="stat-sfx">+</span></div>
+        <div class="stat-lbl">Projects Delivered</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-fade" style="--d:.1s">
+        <div class="stat-icon-sm"><i class="fas fa-users"></i></div>
+        <div class="stat-val"><span class="counter" data-target="80">0</span><span class="stat-sfx">+</span></div>
+        <div class="stat-lbl">Happy Clients</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-fade" style="--d:.2s">
+        <div class="stat-icon-sm"><i class="fas fa-calendar-check"></i></div>
+        <div class="stat-val"><span class="counter" data-target="5">0</span><span class="stat-sfx">+</span></div>
+        <div class="stat-lbl">Years Experience</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-fade" style="--d:.3s">
+        <div class="stat-icon-sm"><i class="fas fa-star"></i></div>
+        <div class="stat-val"><span class="counter" data-target="98">0</span><span class="stat-sfx">%</span></div>
+        <div class="stat-lbl">Client Satisfaction</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal-fade" style="--d:.4s">
+        <div class="stat-icon-sm"><i class="fas fa-globe"></i></div>
+        <div class="stat-val"><span class="counter" data-target="12">0</span><span class="stat-sfx">+</span></div>
+        <div class="stat-lbl">Countries Served</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-visual reveal-fade">
+        <div class="cube-scene">
+          <div class="cube3d" id="cube3d">
+            <div class="c-face c-front"><i class="fas fa-code"></i></div>
+            <div class="c-face c-back"><i class="fas fa-database"></i></div>
+            <div class="c-face c-left"><i class="fas fa-mobile-alt"></i></div>
+            <div class="c-face c-right"><i class="fas fa-cloud"></i></div>
+            <div class="c-face c-top"><i class="fas fa-brain"></i></div>
+            <div class="c-face c-bottom"><i class="fas fa-palette"></i></div>
+          </div>
+        </div>
+        <div class="about-float-cards">
+          <div class="afc glass">
+            <i class="fas fa-trophy"></i>
+            <div><strong>Top Rated</strong><span>Clutch &amp; Upwork</span></div>
+          </div>
+          <div class="afc glass afc-2">
+            <i class="fas fa-bolt"></i>
+            <div><strong>Fast Delivery</strong><span>On-time, every time</span></div>
+          </div>
+          <div class="afc glass afc-3">
+            <i class="fas fa-shield-alt"></i>
+            <div><strong>NDA Protected</strong><span>Full IP ownership</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="sec-badge reveal-fade">Our Story</span>
+        <h2 class="sec-title reveal-fade" style="--d:.1s">Built to Help <span class="grad">Businesses Grow</span></h2>
+        <p class="about-lead reveal-fade" style="--d:.2s">
+          Auxano — from the Greek <em>αὐξάνω</em>, meaning <strong>"to grow"</strong> — is more than a dev studio. We are your long-term digital growth partners.
+        </p>
+        <p class="reveal-fade" style="--d:.25s">
+          Founded by <strong>Pratik Sharma</strong> in the heart of Delhi, Auxano was born from a passion for solving real business problems with technology. Since 2019, we've grown from a freelance practice into a full-service studio serving clients across India and globally — from early-stage startups to established enterprises.
+        </p>
+        <p class="reveal-fade" style="--d:.3s">
+          Our multidisciplinary team of designers, developers, strategists, and DevOps engineers works as one cohesive unit — ensuring every product we ship isn't just functional, but extraordinary. We don't just write code; we craft digital experiences that move businesses forward.
+        </p>
+        <div class="about-values reveal-fade" style="--d:.35s">
+          <div class="av-item">
+            <i class="fas fa-bullseye"></i>
+            <div><strong>Precision</strong><span>Every pixel, every line</span></div>
+          </div>
+          <div class="av-item">
+            <i class="fas fa-lightbulb"></i>
+            <div><strong>Innovation</strong><span>Cutting-edge solutions</span></div>
+          </div>
+          <div class="av-item">
+            <i class="fas fa-handshake"></i>
+            <div><strong>Partnership</strong><span>Your success is ours</span></div>
+          </div>
+          <div class="av-item">
+            <i class="fas fa-expand-arrows-alt"></i>
+            <div><strong>Scalability</strong><span>Built to grow with you</span></div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary reveal-fade magnetic" style="--d:.4s">Work With Us <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section process" id="process">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">How We Work</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Our Battle-Tested <span class="grad">Process</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">A proven, agile approach that ensures quality, speed, and satisfaction at every stage.</p>
+    </div>
+    <div class="process-track">
+      <div class="process-line"></div>
+
+      <div class="process-step reveal-up" style="--d:0s">
+        <div class="pstep-num">01</div>
+        <div class="pstep-icon"><i class="fas fa-search"></i></div>
+        <div class="pstep-card glass">
+          <h3>Discover &amp; Strategy</h3>
+          <p>Deep-dive into your business goals, target audience, and competitive landscape. We define the roadmap, select the ideal tech stack, and set clear success metrics before writing a single line of code.</p>
+          <ul class="pstep-list">
+            <li><i class="fas fa-check-circle"></i>Requirements Analysis</li>
+            <li><i class="fas fa-check-circle"></i>Market Research</li>
+            <li><i class="fas fa-check-circle"></i>Technical Architecture</li>
+            <li><i class="fas fa-check-circle"></i>Project Roadmap</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="process-step reveal-up" style="--d:.1s">
+        <div class="pstep-num">02</div>
+        <div class="pstep-icon"><i class="fas fa-pencil-ruler"></i></div>
+        <div class="pstep-card glass">
+          <h3>Design &amp; Prototype</h3>
+          <p>Stunning UI/UX with interactive, high-fidelity prototypes. We iterate rapidly based on your feedback before touching a single line of code — saving time and ensuring perfection.</p>
+          <ul class="pstep-list">
+            <li><i class="fas fa-check-circle"></i>Wireframing &amp; Sitemap</li>
+            <li><i class="fas fa-check-circle"></i>Visual Design</li>
+            <li><i class="fas fa-check-circle"></i>Interactive Prototypes</li>
+            <li><i class="fas fa-check-circle"></i>Design System</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="process-step reveal-up" style="--d:.2s">
+        <div class="pstep-num">03</div>
+        <div class="pstep-icon"><i class="fas fa-laptop-code"></i></div>
+        <div class="pstep-card glass">
+          <h3>Develop &amp; Test</h3>
+          <p>Agile 2-week sprints with continuous QA and daily standups. Clean, scalable, well-documented code with comprehensive automated and manual test coverage.</p>
+          <ul class="pstep-list">
+            <li><i class="fas fa-check-circle"></i>Agile Sprint Development</li>
+            <li><i class="fas fa-check-circle"></i>Peer Code Reviews</li>
+            <li><i class="fas fa-check-circle"></i>Automated QA Testing</li>
+            <li><i class="fas fa-check-circle"></i>Performance Optimization</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="process-step reveal-up" style="--d:.3s">
+        <div class="pstep-num">04</div>
+        <div class="pstep-icon"><i class="fas fa-rocket"></i></div>
+        <div class="pstep-card glass">
+          <h3>Launch &amp; Scale</h3>
+          <p>Smooth zero-downtime CI/CD deployment with real-time monitoring, alerting, and dedicated post-launch support. We stay with you long after the launch day.</p>
+          <ul class="pstep-list">
+            <li><i class="fas fa-check-circle"></i>CI/CD Deployment</li>
+            <li><i class="fas fa-check-circle"></i>Performance Monitoring</li>
+            <li><i class="fas fa-check-circle"></i>30-Day Free Support</li>
+            <li><i class="fas fa-check-circle"></i>Growth Consulting</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section portfolio" id="portfolio">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Our Work</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Projects That <span class="grad">Speak Loudly</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">A curated selection of our finest work across web, mobile, AI, and design projects.</p>
+    </div>
+
+    <div class="port-filters reveal-fade" style="--d:.25s">
+      <button class="pfilt active" data-filter="all">All Projects</button>
+      <button class="pfilt" data-filter="web">Web App</button>
+      <button class="pfilt" data-filter="mobile">Mobile</button>
+      <button class="pfilt" data-filter="ai">AI / ML</button>
+      <button class="pfilt" data-filter="design">Design</button>
+    </div>
+
+    <div class="port-grid" id="port-grid">
+
+      <!-- FinTrack Pro -->
+      <div class="port-card glass reveal-up" data-cat="web" style="--d:0s">
+        <div class="port-preview">
+          <div class="mock-browser">
+            <div class="mb-bar"><span></span><span></span><span></span><span class="mb-url">fintrack.app</span></div>
+            <div class="mb-body ft-ui">
+              <div class="ft-sidebar">
+                <div class="ft-nav-item active"></div>
+                <div class="ft-nav-item"></div>
+                <div class="ft-nav-item"></div>
+                <div class="ft-nav-item"></div>
+              </div>
+              <div class="ft-main">
+                <div class="ft-title">Portfolio Overview</div>
+                <div class="ft-metric">₹24.8L <span class="up">+18.4%</span></div>
+                <div class="ft-chart-area">
+                  <svg viewBox="0 0 160 60" class="ft-line-chart">
+                    <defs>
+                      <linearGradient id="chartGrad1" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.5"/>
+                        <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <polyline points="0,50 30,35 60,40 90,20 120,28 160,10" fill="none" stroke="#00D4FF" stroke-width="2"/>
+                    <polygon points="0,50 30,35 60,40 90,20 120,28 160,10 160,60 0,60" fill="url(#chartGrad1)"/>
+                  </svg>
+                </div>
+                <div class="ft-row">
+                  <div class="ft-pill green">Stocks +12%</div>
+                  <div class="ft-pill blue">Crypto +31%</div>
+                  <div class="ft-pill amber">Real Estate</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="port-info">
+          <span class="port-cat">Web App · FinTech</span>
+          <h3>FinTrack Pro</h3>
+          <p>Real-time financial dashboard with AI-driven insights, portfolio tracking, and multi-asset analytics. Handles ₹500Cr+ in tracked assets.</p>
+          <div class="port-tags"><span>React</span><span>Node.js</span><span>PostgreSQL</span><span>D3.js</span><span>Redis</span></div>
+          <a href="#contact" class="port-link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <!-- MediConnect -->
+      <div class="port-card glass reveal-up" data-cat="mobile" style="--d:.07s">
+        <div class="port-preview">
+          <div class="mock-phone">
+            <div class="mp-notch"></div>
+            <div class="mp-screen mc-ui">
+              <div class="mc-head">MediConnect <i class="fas fa-heartbeat"></i></div>
+              <div class="mc-doc-card">
+                <div class="mc-avatar">Dr</div>
+                <div><div class="mc-name">Dr. Priya Sharma</div><div class="mc-spec">Cardiologist · 4.9★</div></div>
+              </div>
+              <div class="mc-slots">
+                <div class="mc-slot active">10:00 AM</div>
+                <div class="mc-slot">11:30 AM</div>
+                <div class="mc-slot">2:00 PM</div>
+              </div>
+              <div class="mc-cta">Book Appointment</div>
+            </div>
+          </div>
+        </div>
+        <div class="port-info">
+          <span class="port-cat">Mobile App · HealthTech</span>
+          <h3>MediConnect</h3>
+          <p>Healthcare platform connecting patients &amp; doctors. Video consultations, e-prescriptions, health records — 50,000+ active users.</p>
+          <div class="port-tags"><span>Flutter</span><span>Firebase</span><span>WebRTC</span><span>Stripe</span></div>
+          <a href="#contact" class="port-link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <!-- ShopNow -->
+      <div class="port-card glass reveal-up" data-cat="web" style="--d:.14s">
+        <div class="port-preview">
+          <div class="mock-browser">
+            <div class="mb-bar"><span></span><span></span><span></span><span class="mb-url">shopnow.store</span></div>
+            <div class="mb-body sn-ui">
+              <div class="sn-nav">ShopNow <span class="sn-cart"><i class="fas fa-shopping-cart"></i> 3</span></div>
+              <div class="sn-cats"><span class="sn-cat active">All</span><span class="sn-cat">Electronics</span><span class="sn-cat">Fashion</span></div>
+              <div class="sn-products">
+                <div class="sn-prod"><div class="sn-img sn-img1"></div><div class="sn-price">₹2,499</div></div>
+                <div class="sn-prod"><div class="sn-img sn-img2"></div><div class="sn-price">₹1,299</div></div>
+                <div class="sn-prod"><div class="sn-img sn-img3"></div><div class="sn-price">₹3,999</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="port-info">
+          <span class="port-cat">E-Commerce · Retail</span>
+          <h3>ShopNow Platform</h3>
+          <p>Full-featured e-commerce with inventory management, multi-vendor support, and real-time analytics. Processing ₹1Cr+ monthly GMV.</p>
+          <div class="port-tags"><span>Next.js</span><span>MongoDB</span><span>Redis</span><span>Razorpay</span></div>
+          <a href="#contact" class="port-link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <!-- InsightAI -->
+      <div class="port-card glass reveal-up" data-cat="ai" style="--d:.21s">
+        <div class="port-preview">
+          <div class="mock-browser">
+            <div class="mb-bar"><span></span><span></span><span></span><span class="mb-url">insightai.co</span></div>
+            <div class="mb-body ai-ui">
+              <div class="ai-header-ui"><i class="fas fa-brain"></i> InsightAI Dashboard</div>
+              <div class="ai-prompt">Analyse Q3 revenue trends by region…</div>
+              <div class="ai-resp">
+                <div class="ai-line"></div>
+                <div class="ai-line short"></div>
+                <div class="ai-badge">📈 +34% YoY · North India leads</div>
+              </div>
+              <div class="ai-chips">
+                <div class="ai-chip">Forecast</div>
+                <div class="ai-chip">Export</div>
+                <div class="ai-chip">Share</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="port-info">
+          <span class="port-cat">AI / ML · Analytics</span>
+          <h3>InsightAI Dashboard</h3>
+          <p>AI-powered business analytics with natural language queries, predictive modelling, and automated executive reports.</p>
+          <div class="port-tags"><span>Python</span><span>LangChain</span><span>OpenAI</span><span>FastAPI</span></div>
+          <a href="#contact" class="port-link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <!-- TravelMate -->
+      <div class="port-card glass reveal-up" data-cat="mobile" style="--d:.28s">
+        <div class="port-preview">
+          <div class="mock-phone">
+            <div class="mp-notch"></div>
+            <div class="mp-screen tm-ui">
+              <div class="tm-hero-img"></div>
+              <div class="tm-overlay">
+                <div class="tm-dest">✈ Goa, India</div>
+                <div class="tm-info">5 days · ₹28,999 /person</div>
+                <div class="tm-row">
+                  <div class="tm-tag">🏨 Beach Resort</div>
+                  <div class="tm-tag">🍽 All Meals</div>
+                </div>
+                <div class="tm-cta">Book Now</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="port-info">
+          <span class="port-cat">Mobile App · Travel</span>
+          <h3>TravelMate</h3>
+          <p>AI itinerary planning, hotel booking, and group travel coordination in one sleek app. 10,000+ trips planned.</p>
+          <div class="port-tags"><span>React Native</span><span>Node.js</span><span>Maps API</span><span>AI</span></div>
+          <a href="#contact" class="port-link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <!-- EduLearn -->
+      <div class="port-card glass reveal-up" data-cat="design" style="--d:.35s">
+        <div class="port-preview">
+          <div class="design-prev">
+            <div class="dp-logo-area">
+              <div class="dp-logo-mark">E</div>
+              <div class="dp-logo-text">EduLearn</div>
+            </div>
+            <div class="dp-palette">
+              <div class="dp-swatch" style="background:#6C63FF"></div>
+              <div class="dp-swatch" style="background:#FF6584"></div>
+              <div class="dp-swatch" style="background:#43CBFF"></div>
+              <div class="dp-swatch" style="background:#FFC947"></div>
+            </div>
+            <div class="dp-type">
+              <div class="dp-t1">Aa</div>
+              <div class="dp-t2">Body text sample — DM Sans</div>
+            </div>
+            <div class="dp-components">
+              <div class="dp-btn">Primary</div>
+              <div class="dp-tag">Tag</div>
+            </div>
+          </div>
+        </div>
+        <div class="port-info">
+          <span class="port-cat">Brand Design · EdTech</span>
+          <h3>EduLearn Brand Identity</h3>
+          <p>Complete brand identity &amp; design system for an EdTech startup — logo, UI kit, marketing assets, motion guidelines.</p>
+          <div class="port-tags"><span>Figma</span><span>Brand Strategy</span><span>Design System</span><span>Motion</span></div>
+          <a href="#contact" class="port-link">View Case Study <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="port-cta reveal-fade">
+      <a href="#contact" class="btn-ghost magnetic">Discuss Your Project <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CASE STUDY -->
+<section class="section showcase" id="showcase">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Featured Case Study</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">How We Built a <span class="grad">₹500Cr Dashboard</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">A deep-dive into FinTrack Pro — from concept to 50,000+ users in 8 months.</p>
+    </div>
+    <div class="showcase-grid reveal-up">
+      <div class="showcase-visual glass">
+        <div class="sc-browser">
+          <div class="mb-bar"><span></span><span></span><span></span><span class="mb-url">fintrack.app/dashboard</span></div>
+          <div class="sc-body">
+            <div class="sc-header">
+              <div class="sc-title-area">
+                <div class="sc-title-text">Portfolio Dashboard</div>
+                <div class="sc-subtitle-text">Real-time · Powered by AI</div>
+              </div>
+              <div class="sc-badge-live"><span class="badge-pulse"></span> Live</div>
+            </div>
+            <div class="sc-metrics-row">
+              <div class="sc-metric-card"><div class="scm-val">₹24.8L</div><div class="scm-lbl">Portfolio Value</div><div class="scm-change up-text">+18.4%</div></div>
+              <div class="sc-metric-card"><div class="scm-val">42</div><div class="scm-lbl">Holdings</div><div class="scm-change up-text">+3 new</div></div>
+              <div class="sc-metric-card"><div class="scm-val">₹3.2L</div><div class="scm-lbl">Today's P&amp;L</div><div class="scm-change up-text">+2.1%</div></div>
+            </div>
+            <div class="sc-chart-full">
+              <svg viewBox="0 0 400 100" preserveAspectRatio="none" style="width:100%;height:80px">
+                <defs>
+                  <linearGradient id="scGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.4"/>
+                    <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <polyline points="0,80 40,68 80,72 120,50 160,55 200,38 240,42 280,25 320,30 360,18 400,12" fill="none" stroke="#00D4FF" stroke-width="2.5"/>
+                <polygon points="0,80 40,68 80,72 120,50 160,55 200,38 240,42 280,25 320,30 360,18 400,12 400,100 0,100" fill="url(#scGrad)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="showcase-info">
+        <div class="showcase-stats">
+          <div class="ss-item"><div class="ss-num">8mo</div><div class="ss-lbl">Delivery Time</div></div>
+          <div class="ss-item"><div class="ss-num">50K+</div><div class="ss-lbl">Active Users</div></div>
+          <div class="ss-item"><div class="ss-num">₹500Cr</div><div class="ss-lbl">Assets Tracked</div></div>
+          <div class="ss-item"><div class="ss-num">99.9%</div><div class="ss-lbl">Uptime SLA</div></div>
+        </div>
+        <h3>The Challenge</h3>
+        <p>A leading fintech startup needed a real-time portfolio tracking platform capable of handling 50,000+ concurrent users, with AI-powered insights and sub-100ms data latency across multi-asset classes.</p>
+        <h3>Our Solution</h3>
+        <p>We architected a microservices system on AWS with WebSocket streaming, Redis pub/sub for live data, PostgreSQL + TimescaleDB for financial time-series, and a GPT-4-powered insights engine. The React dashboard renders 1M+ data points with 60fps performance via canvas-based charting.</p>
+        <div class="showcase-tech">
+          <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Redis</span><span>AWS ECS</span><span>OpenAI</span><span>D3.js</span>
+        </div>
+        <a href="#contact" class="btn-primary magnetic" style="margin-top:1.5rem">Build Something Similar <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="section tech-section" id="tech">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Technologies</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Our <span class="grad">Tech Arsenal</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">The most powerful, modern, and battle-tested tools in the industry — we choose the right tool for every job.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-cat glass reveal-up" style="--d:0s">
+        <div class="tc-head"><i class="fas fa-laptop-code"></i> Frontend</div>
+        <div class="tc-items">
+          <div class="tc-item"><span class="tc-sym">⚛</span><span>React 18</span></div>
+          <div class="tc-item"><span class="tc-sym">▲</span><span>Next.js 14</span></div>
+          <div class="tc-item"><span class="tc-sym">💚</span><span>Vue.js 3</span></div>
+          <div class="tc-item"><span class="tc-sym">🎨</span><span>Tailwind CSS</span></div>
+          <div class="tc-item"><span class="tc-sym">📘</span><span>TypeScript</span></div>
+        </div>
+      </div>
+      <div class="tech-cat glass reveal-up" style="--d:.05s">
+        <div class="tc-head"><i class="fas fa-server"></i> Backend</div>
+        <div class="tc-items">
+          <div class="tc-item"><span class="tc-sym">🟢</span><span>Node.js</span></div>
+          <div class="tc-item"><span class="tc-sym">🐍</span><span>Python / Django</span></div>
+          <div class="tc-item"><span class="tc-sym">🚀</span><span>FastAPI</span></div>
+          <div class="tc-item"><span class="tc-sym">💎</span><span>GraphQL</span></div>
+          <div class="tc-item"><span class="tc-sym">🔴</span><span>Redis</span></div>
+        </div>
+      </div>
+      <div class="tech-cat glass reveal-up" style="--d:.1s">
+        <div class="tc-head"><i class="fas fa-database"></i> Database</div>
+        <div class="tc-items">
+          <div class="tc-item"><span class="tc-sym">🐘</span><span>PostgreSQL</span></div>
+          <div class="tc-item"><span class="tc-sym">🍃</span><span>MongoDB</span></div>
+          <div class="tc-item"><span class="tc-sym">🔥</span><span>Firebase</span></div>
+          <div class="tc-item"><span class="tc-sym">📊</span><span>Supabase</span></div>
+          <div class="tc-item"><span class="tc-sym">⚡</span><span>MySQL</span></div>
+        </div>
+      </div>
+      <div class="tech-cat glass reveal-up" style="--d:.15s">
+        <div class="tc-head"><i class="fas fa-cloud"></i> Cloud &amp; DevOps</div>
+        <div class="tc-items">
+          <div class="tc-item"><span class="tc-sym">☁</span><span>AWS (EC2, ECS, S3)</span></div>
+          <div class="tc-item"><span class="tc-sym">🔵</span><span>Google Cloud</span></div>
+          <div class="tc-item"><span class="tc-sym">🐳</span><span>Docker</span></div>
+          <div class="tc-item"><span class="tc-sym">☸</span><span>Kubernetes</span></div>
+          <div class="tc-item"><span class="tc-sym">🔄</span><span>GitHub Actions / CI</span></div>
+        </div>
+      </div>
+      <div class="tech-cat glass reveal-up" style="--d:.2s">
+        <div class="tc-head"><i class="fas fa-mobile-alt"></i> Mobile</div>
+        <div class="tc-items">
+          <div class="tc-item"><span class="tc-sym">💙</span><span>Flutter</span></div>
+          <div class="tc-item"><span class="tc-sym">⚛</span><span>React Native</span></div>
+          <div class="tc-item"><span class="tc-sym">🍎</span><span>Swift / SwiftUI</span></div>
+          <div class="tc-item"><span class="tc-sym">🤖</span><span>Kotlin / Jetpack</span></div>
+          <div class="tc-item"><span class="tc-sym">📱</span><span>Expo</span></div>
+        </div>
+      </div>
+      <div class="tech-cat glass reveal-up" style="--d:.25s">
+        <div class="tc-head"><i class="fas fa-brain"></i> AI &amp; ML</div>
+        <div class="tc-items">
+          <div class="tc-item"><span class="tc-sym">🤖</span><span>OpenAI / GPT-4o</span></div>
+          <div class="tc-item"><span class="tc-sym">🦜</span><span>LangChain</span></div>
+          <div class="tc-item"><span class="tc-sym">🧠</span><span>TensorFlow / PyTorch</span></div>
+          <div class="tc-item"><span class="tc-sym">📦</span><span>Pinecone / Qdrant</span></div>
+          <div class="tc-item"><span class="tc-sym">⚡</span><span>Hugging Face</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section why-us" id="why-us">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Why Auxano</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">The Auxano <span class="grad">Advantage</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">We're not just another dev shop. Here's what makes working with us genuinely different.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card glass reveal-up" style="--d:0s">
+        <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Zero Risk. Full Ownership.</h3>
+        <p>Every project is protected by a watertight NDA. You own 100% of the IP, code, and assets from day one. No vendor lock-in, ever.</p>
+      </div>
+      <div class="why-card glass reveal-up" style="--d:.07s">
+        <div class="why-icon"><i class="fas fa-clock"></i></div>
+        <h3>On Time. Every Time.</h3>
+        <p>Our agile sprints, milestone-based planning, and transparent project tracking ensure on-time delivery. 94% of our projects ship before deadline.</p>
+      </div>
+      <div class="why-card glass reveal-up" style="--d:.14s">
+        <div class="why-icon"><i class="fas fa-comments"></i></div>
+        <h3>Radical Transparency.</h3>
+        <p>Real-time project dashboards, daily stand-up notes, and a dedicated Slack channel for every client. You always know exactly what's happening.</p>
+      </div>
+      <div class="why-card glass reveal-up" style="--d:.21s">
+        <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>ROI-Driven Engineering.</h3>
+        <p>We don't build features — we build business outcomes. Every decision is made through the lens of measurable impact on your key metrics.</p>
+      </div>
+      <div class="why-card glass reveal-up" style="--d:.28s">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <h3>Post-Launch Partnership.</h3>
+        <p>We provide 30 days of free post-launch support on every project, plus affordable monthly retainer plans for ongoing maintenance and growth.</p>
+      </div>
+      <div class="why-card glass reveal-up" style="--d:.35s">
+        <div class="why-icon"><i class="fas fa-award"></i></div>
+        <h3>Senior-Only Team.</h3>
+        <p>No juniors on your project. Every client gets a senior developer as their direct point of contact, with 5+ years of production experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section team" id="team">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">The People</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Meet the <span class="grad">Brilliant Minds</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">A tight-knit team of world-class engineers, designers, and strategists — obsessed with quality.</p>
+    </div>
+    <div class="team-grid">
+
+      <div class="team-card glass featured-card reveal-up" style="--d:0s">
+        <div class="tc-glow-ring"></div>
+        <div class="tc-avatar tc-founder">PS</div>
+        <span class="tc-founder-badge">Founder &amp; CEO</span>
+        <div class="tc-body">
+          <h3>Pratik Sharma</h3>
+          <span class="tc-role">Lead Full Stack Architect</span>
+          <p>8+ years building scalable products. Ex-Google Summer of Code. Architected systems serving millions of users across fintech, healthtech, and edtech.</p>
+          <div class="tc-skills"><span>React</span><span>Node.js</span><span>AWS</span><span>System Design</span><span>AI/ML</span></div>
+        </div>
+        <div class="tc-social">
+          <a href="#contact" class="ts-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#contact" class="ts-btn" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#contact" class="ts-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal-up" style="--d:.08s">
+        <div class="tc-glow-ring"></div>
+        <div class="tc-avatar tc-design">AK</div>
+        <div class="tc-body">
+          <h3>Ananya Kapoor</h3>
+          <span class="tc-role">UI/UX Design Lead</span>
+          <p>Award-winning designer with 6 years at top agencies. Specialises in design systems, user research, and conversion-optimised interfaces.</p>
+          <div class="tc-skills"><span>Figma</span><span>Framer</span><span>User Research</span><span>Motion</span></div>
+        </div>
+        <div class="tc-social">
+          <a href="#contact" class="ts-btn" title="Dribbble"><i class="fab fa-dribbble"></i></a>
+          <a href="#contact" class="ts-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#contact" class="ts-btn" title="Behance"><i class="fab fa-behance"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal-up" style="--d:.16s">
+        <div class="tc-glow-ring"></div>
+        <div class="tc-avatar tc-backend">RV</div>
+        <div class="tc-body">
+          <h3>Rahul Verma</h3>
+          <span class="tc-role">Backend Architect</span>
+          <p>7 years engineering high-performance APIs and distributed systems. Expert in microservices, event-driven architecture, and database optimisation.</p>
+          <div class="tc-skills"><span>Python</span><span>Node.js</span><span>Kubernetes</span><span>PostgreSQL</span></div>
+        </div>
+        <div class="tc-social">
+          <a href="#contact" class="ts-btn" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#contact" class="ts-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#contact" class="ts-btn" title="Stack Overflow"><i class="fab fa-stack-overflow"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal-up" style="--d:.24s">
+        <div class="tc-glow-ring"></div>
+        <div class="tc-avatar tc-devops">PJ</div>
+        <div class="tc-body">
+          <h3>Priya Joshi</h3>
+          <span class="tc-role">DevOps &amp; Cloud Engineer</span>
+          <p>AWS Certified Solutions Architect. Manages multi-cloud infrastructure for clients processing millions in daily transactions. 99.99% uptime record.</p>
+          <div class="tc-skills"><span>AWS</span><span>Terraform</span><span>Docker</span><span>CI/CD</span></div>
+        </div>
+        <div class="tc-social">
+          <a href="#contact" class="ts-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#contact" class="ts-btn" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#contact" class="ts-btn" title="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="team-card glass reveal-up" style="--d:.32s">
+        <div class="tc-glow-ring"></div>
+        <div class="tc-avatar tc-mobile">AS</div>
+        <div class="tc-body">
+          <h3>Arjun Singh</h3>
+          <span class="tc-role">Mobile App Lead</span>
+          <p>5 years building pixel-perfect Flutter &amp; React Native apps. Published 20+ apps on Play Store and App Store with 4.8★ average rating.</p>
+          <div class="tc-skills"><span>Flutter</span><span>React Native</span><span>Swift</span><span>Kotlin</span></div>
+        </div>
+        <div class="tc-social">
+          <a href="#contact" class="ts-btn" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#contact" class="ts-btn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#contact" class="ts-btn" title="Dribbble"><i class="fab fa-dribbble"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Client Love</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">What Our Clients <span class="grad">Say About Us</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">Don't take our word for it — hear from the founders, CTOs, and product leaders we've worked with.</p>
+    </div>
+    <div class="testi-slider reveal-fade" style="--d:.2s">
+      <div class="testi-track" id="testi-track">
+
+        <div class="testi-card glass">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>Auxano didn't just build our FinTrack platform — they architected our entire technical vision. Pratik and the team treated our startup like their own, working weekends to hit launch day. The product exceeded every metric we set. Worth every rupee and more.</p>
+          <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#2a6be8,#00d4ff)">RK</div>
+            <div class="testi-meta"><strong>Rajesh Kumar</strong><span>CEO, FinStart Inc · Mumbai</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card glass">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>MediConnect went from idea to 50,000 active users in 8 months. Auxano's Flutter expertise is genuinely world-class — the app is faster and more polished than anything I've seen from 10x bigger agencies. The post-launch support has been phenomenal.</p>
+          <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#22d35f,#06b6d4)">KP</div>
+            <div class="testi-meta"><strong>Kavya Patel</strong><span>Founder, MediCare Health · Delhi</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card glass">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>Our ShopNow platform processes ₹1Cr+ monthly and hasn't had a single significant downtime incident in 18 months. The team's obsession with code quality and performance is unmatched. Transparent, professional, and genuinely talented.</p>
+          <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">AM</div>
+            <div class="testi-meta"><strong>Aryan Mehta</strong><span>Product Manager, ShopNow · Bangalore</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card glass">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>The InsightAI dashboard Auxano built is genuinely revolutionary for our business. Natural language queries on live data — something I thought was 2 years away — delivered in 4 months. The AI integration is seamless, accurate, and actually reliable.</p>
+          <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#8b5cf6,#ec4899)">SR</div>
+            <div class="testi-meta"><strong>Sunita Rao</strong><span>CTO, TechVentures · Hyderabad</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card glass">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>Ananya's team redesigned our entire brand and it completely transformed how investors and clients perceive us. The EduLearn identity system is so comprehensive it practically designs itself. Auxano is the only agency I'd recommend without hesitation.</p>
+          <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#2a6be8,#6c63ff)">VN</div>
+            <div class="testi-meta"><strong>Vikram Nair</strong><span>Director, EduLearn · Pune</span></div>
+          </div>
+        </div>
+
+        <div class="testi-card glass">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <div class="testi-quote"><i class="fas fa-quote-left"></i></div>
+          <p>We needed a DevOps overhaul that took us from 2-week release cycles to multiple deploys per day. Priya's work reduced our infrastructure costs by 40% while improving availability to 99.99%. That's the Auxano difference — real, measurable impact.</p>
+          <div class="testi-author">
+            <div class="testi-av" style="background:linear-gradient(135deg,#43cbff,#9708cc)">DS</div>
+            <div class="testi-meta"><strong>Deepak Sharma</strong><span>Engineering VP, LogiSoft · Chennai</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button class="tctl-btn" id="testi-prev" aria-label="Previous testimonial"><i class="fas fa-arrow-left"></i></button>
+      <div class="testi-dots" id="testi-dots"></div>
+      <button class="tctl-btn" id="testi-next" aria-label="Next testimonial"><i class="fas fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Transparent Pricing</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Simple, Honest <span class="grad">Pricing</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">No surprises, no hidden fees. Choose the engagement model that works for your business.</p>
+    </div>
+
+    <div class="pricing-toggle reveal-fade" style="--d:.25s">
+      <span class="ptog-lbl" id="ptog-monthly" data-active="true">Monthly Retainer</span>
+      <div class="ptog-switch" id="ptog-switch" role="switch" aria-checked="false" tabindex="0">
+        <div class="ptog-dot"></div>
+      </div>
+      <span class="ptog-lbl" id="ptog-project" data-active="false">Per Project <span class="best-val">Popular</span></span>
+    </div>
+
+    <div class="pricing-grid reveal-up">
+
+      <div class="price-card glass">
+        <div class="pc-label">Starter</div>
+        <div class="pc-price">
+          <sup>₹</sup>
+          <span class="pc-amt" id="p0-amt">4,999</span>
+          <span class="pc-per" id="p0-per">/month</span>
+        </div>
+        <p class="pc-desc">Perfect for growing businesses that need a reliable tech partner for ongoing maintenance, minor features, and support.</p>
+        <ul class="pc-feat">
+          <li class="yes"><i class="fas fa-check-circle"></i> Up to 20 dev hours/month</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Bug fixes &amp; patches</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Performance monitoring</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Weekly progress report</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Email &amp; WhatsApp support</li>
+          <li class="no"><i class="fas fa-times-circle"></i> New feature development</li>
+          <li class="no"><i class="fas fa-times-circle"></i> Dedicated project manager</li>
+        </ul>
+        <a href="#contact" class="btn-price magnetic">Get Started <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="price-card glass price-pop">
+        <div class="price-pop-glow"></div>
+        <div class="pc-label pop-label">◈ Growth — Most Popular</div>
+        <div class="pc-price">
+          <sup>₹</sup>
+          <span class="pc-amt" id="p1-amt">14,999</span>
+          <span class="pc-per" id="p1-per">/month</span>
+        </div>
+        <p class="pc-desc">Full-scale development for startups and scale-ups building new products, features, and digital infrastructure.</p>
+        <ul class="pc-feat">
+          <li class="yes"><i class="fas fa-check-circle"></i> Up to 80 dev hours/month</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> New feature development</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> UI/UX design included</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Code reviews &amp; QA</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Dedicated project manager</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> 24/7 priority support</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Monthly strategy call</li>
+        </ul>
+        <a href="#contact" class="btn-price btn-price-pop magnetic">Start Growing <i class="fas fa-rocket"></i></a>
+      </div>
+
+      <div class="price-card glass">
+        <div class="pc-label">Enterprise</div>
+        <div class="pc-price">
+          <span class="pc-amt pc-custom" id="p2-amt">Custom</span>
+        </div>
+        <p class="pc-desc">End-to-end digital transformation for enterprises. Dedicated team, custom SLAs, and complete technical ownership.</p>
+        <ul class="pc-feat">
+          <li class="yes"><i class="fas fa-check-circle"></i> Unlimited dev hours</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Dedicated senior team</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Full product ownership</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> Custom SLA &amp; KPIs</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> On-site collaboration</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> CTO advisory included</li>
+          <li class="yes"><i class="fas fa-check-circle"></i> White-glove onboarding</li>
+        </ul>
+        <a href="#contact" class="btn-price magnetic">Talk to Us <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+    <p class="price-note reveal-fade">All plans include NDA, full IP transfer, and a 7-day money-back guarantee. Need something custom? <a href="#contact">Let's talk.</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq" id="faq">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">FAQs</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Questions We <span class="grad">Get Asked</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">Everything you need to know before working with us.</p>
+    </div>
+    <div class="faq-grid reveal-fade" style="--d:.2s">
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          How long does a typical project take?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>Project timelines vary based on scope and complexity. A landing page or simple web app typically takes 3–4 weeks. A full-featured SaaS platform or mobile app usually requires 8–16 weeks. After our initial discovery call, we provide a detailed timeline with clear milestones. We've never missed a committed launch date.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          What is your development process?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>We follow an agile, sprint-based methodology. Discovery → Design → Development → QA → Launch → Support. Every 2 weeks you receive a sprint demo with working software. You'll always know exactly what's been built, what's in progress, and what's next — no black-box development at Auxano.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          Do you provide post-launch support?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>Absolutely. Every project includes 30 days of free post-launch support covering bug fixes, minor adjustments, and technical guidance. For ongoing support, our Growth and Enterprise retainer plans provide continuous development, monitoring, and 24/7 emergency response. Most of our clients partner with us long-term.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          How do you handle NDA and intellectual property?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>We sign a comprehensive NDA before any project discussion begins — protecting your idea from the very first call. Once the project is complete and payment is received, you receive 100% ownership of all code, designs, databases, and assets. No royalties, no license fees, no strings attached. We take IP rights very seriously.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          How do you communicate during a project?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>You get a dedicated Slack channel, a shared project dashboard (Notion or Linear), weekly video calls, and direct WhatsApp access to your project lead. You'll never wait more than 4 hours for a response during business hours (9 AM – 7 PM IST), and critical issues are addressed within 1 hour around the clock.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          Can you work with our existing in-house team?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>Yes, and we do this often. We integrate seamlessly with existing teams as a specialised extension — whether that's embedded developers, a design squad, or a dedicated DevOps function. We follow your existing code standards, version control practices, and tooling to ensure a smooth collaboration.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          What makes Auxano different from other agencies?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>Three things: (1) Senior-only teams — no juniors on client projects. (2) Product mindset — we think like co-founders, not contractors, always asking "will this move the business forward?" (3) Radical transparency — you have real-time access to everything happening on your project. And we've never missed a committed launch date.</p></div>
+      </div>
+
+      <div class="faq-item glass">
+        <button class="faq-q" aria-expanded="false">
+          Do you work with international clients?
+          <span class="faq-ico"><i class="fas fa-plus"></i></span>
+        </button>
+        <div class="faq-a"><p>Yes — approximately 30% of our clients are based outside India. We work with clients across the US, UK, UAE, Singapore, and Australia. We accept payments in INR, USD, GBP, and AED via bank transfer or Stripe. Timezone flexibility is built into our process for international collaborations.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge reveal-fade">Get In Touch</span>
+      <h2 class="sec-title reveal-fade" style="--d:.1s">Let's Build Something <span class="grad">Extraordinary</span></h2>
+      <p class="sec-sub reveal-fade" style="--d:.2s">Tell us about your project. We'll get back to you within 24 hours with a detailed plan.</p>
+    </div>
+    <div class="contact-grid">
+
+      <div class="contact-info reveal-fade">
+        <div class="ci-item glass">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <div class="ci-body"><strong>Email Us</strong><a href="mailto:hello.auxano@gmail.com">hello.auxano@gmail.com</a></div>
+        </div>
+        <div class="ci-item glass">
+          <div class="ci-icon ci-wa"><i class="fab fa-whatsapp"></i></div>
+          <div class="ci-body"><strong>WhatsApp</strong><a href="https://wa.me/919999999999" target="_blank" rel="noopener">+91 99999 99999</a></div>
+        </div>
+        <div class="ci-item glass">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div class="ci-body"><strong>Our Office</strong><span>6 Marg, Delhi, India – 110001</span></div>
+        </div>
+        <div class="ci-item glass">
+          <div class="ci-icon"><i class="fas fa-clock"></i></div>
+          <div class="ci-body"><strong>Working Hours</strong><span>Mon – Sat: 9:00 AM – 7:00 PM IST</span></div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="cs-btn glass" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="cs-btn glass" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="cs-btn glass" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="cs-btn glass" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" class="cs-btn glass" aria-label="Dribbble" title="Dribbble"><i class="fab fa-dribbble"></i></a>
+        </div>
+        <div class="response-guarantee glass">
+          <i class="fas fa-bolt"></i>
+          <div><strong>24-Hour Response Guarantee</strong><span>We respond to every inquiry within one business day — guaranteed.</span></div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap glass reveal-up" style="--d:.1s">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="cf-row">
+            <div class="cf-grp">
+              <label for="cf-name">Your Name *</label>
+              <input type="text" id="cf-name" name="name" placeholder="Rahul Sharma" required autocomplete="name" />
+              <span class="cf-err" id="err-name"></span>
+            </div>
+            <div class="cf-grp">
+              <label for="cf-email">Email Address *</label>
+              <input type="email" id="cf-email" name="email" placeholder="rahul@company.com" required autocomplete="email" />
+              <span class="cf-err" id="err-email"></span>
+            </div>
+          </div>
+          <div class="cf-row">
+            <div class="cf-grp">
+              <label for="cf-phone">Phone Number</label>
+              <input type="tel" id="cf-phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+            </div>
+            <div class="cf-grp">
+              <label for="cf-budget">Project Budget</label>
+              <select id="cf-budget" name="budget">
+                <option value="">Select Budget Range</option>
+                <option value="under-50k">Under ₹50,000</option>
+                <option value="50k-2L">₹50,000 – ₹2,00,000</option>
+                <option value="2L-5L">₹2,00,000 – ₹5,00,000</option>
+                <option value="5L-10L">₹5,00,000 – ₹10,00,000</option>
+                <option value="10L+">₹10,00,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="cf-grp">
+            <label for="cf-service">Service Required *</label>
+            <select id="cf-service" name="service" required>
+              <option value="">What do you need?</option>
+              <option value="web">Full Stack Web Development</option>
+              <option value="mobile">Mobile App Development</option>
+              <option value="uiux">UI/UX Design</option>
+              <option value="cloud">Cloud &amp; DevOps</option>
+              <option value="ai">AI / ML Integration</option>
+              <option value="brand">Brand &amp; Identity</option>
+              <option value="full">Complete Digital Solution</option>
+            </select>
+            <span class="cf-err" id="err-service"></span>
+          </div>
+          <div class="cf-grp">
+            <label for="cf-message">Tell Us About Your Project *</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Describe your project, goals, timeline, and any specific requirements…" required></textarea>
+            <span class="cf-err" id="err-message"></span>
+          </div>
+          <button type="submit" class="btn-submit" id="btn-submit">
+            <span class="bs-text">Send Message</span>
+            <span class="bs-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Sending…</span>
+            <i class="fas fa-paper-plane bs-icon"></i>
+          </button>
+          <div class="cf-success" id="cf-success" style="display:none">
+            <i class="fas fa-check-circle"></i>
+            <div>
+              <strong>Message sent!</strong>
+              <p>We'll get back to you within 24 hours. Check your email for a confirmation.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-glow-orb"></div>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <span class="logo-sym">◈</span><span>AUXANO</span>
+        </a>
+        <p>Crafting digital excellence since 2019. Your vision, our expertise — together we build the future one product at a time.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="GitHub" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Dribbble" title="Dribbble"><i class="fab fa-dribbble"></i></a>
+        </div>
+        <div class="footer-trust"><i class="fas fa-shield-alt"></i><span>NDA Protected · Full IP Ownership · ISO Quality Standards</span></div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Web Development</a></li>
+          <li><a href="#services">Mobile Apps</a></li>
+          <li><a href="#services">UI/UX Design</a></li>
+          <li><a href="#services">Cloud &amp; DevOps</a></li>
+          <li><a href="#services">AI Integration</a></li>
+          <li><a href="#services">Brand Identity</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#portfolio">Our Work</a></li>
+          <li><a href="#showcase">Case Studies</a></li>
+          <li><a href="#team">Meet the Team</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Technologies</h4>
+        <ul>
+          <li><a href="#tech">React &amp; Next.js</a></li>
+          <li><a href="#tech">Node.js &amp; Python</a></li>
+          <li><a href="#tech">Flutter &amp; React Native</a></li>
+          <li><a href="#tech">AWS &amp; GCP</a></li>
+          <li><a href="#tech">AI &amp; Machine Learning</a></li>
+          <li><a href="#tech">Figma &amp; Design</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact-col">
+        <h4>Contact</h4>
+        <ul class="fc-contact">
+          <li><i class="fas fa-envelope"></i><a href="mailto:hello.auxano@gmail.com">hello.auxano@gmail.com</a></li>
+          <li><i class="fab fa-whatsapp"></i><a href="https://wa.me/919999999999" target="_blank" rel="noopener">+91 99999 99999</a></li>
+          <li><i class="fas fa-map-marker-alt"></i><span>6 Marg, Delhi, India – 110001</span></li>
+          <li><i class="fas fa-clock"></i><span>Mon–Sat 9AM–7PM IST</span></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span data-year></span> Auxano Studio. All rights reserved. Built with <span class="heart">♥</span> in Delhi, India.</p>
+      <div class="fb-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll-to-top -->
+<button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
